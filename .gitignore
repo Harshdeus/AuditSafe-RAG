@@ -1,0 +1,19 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# AWS CDK build output
+cdk.out/
+
+# Secrets
+.env
+
+# OS / editor files
+.DS_Store
+.idea/
+.vscode/
